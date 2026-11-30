@@ -469,12 +469,16 @@ a.p-it:hover{transform:translateY(-3px)}
 .kick-or{display:inline-block;background:var(--or);color:var(--ink);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:3px;margin-bottom:16px}
 .om h2.om-lead{font-size:clamp(25px,2.1vw,34px);text-transform:none;letter-spacing:0}
 .om .txt>p{margin-top:16px}
-.om .split{align-items:start}
+.om .split{align-items:center}
 .om-h3{margin-top:30px}
 .om-sig{display:flex;flex-direction:column;color:var(--muted);font-size:15px}.om-sig b{color:var(--ink);font-size:17px}
 .om-ph img{border-radius:var(--r);width:100%}
 .om-hist{margin-top:clamp(40px,5vw,72px)}.om-hist .om-h3{margin-top:0}
 .om>.wrap>.om-h3{margin-top:clamp(40px,5vw,64px)}
+.om-hist-full{margin-top:clamp(36px,4vw,60px)}.om-hist-full .om-h3{margin-top:0}
+.om-cols{margin-top:12px}.om-cols p{margin:0}.om-hist-full .acts{margin-top:26px}
+@media(min-width:901px){.om .split.om-hist{align-items:stretch}.om-hist .om-ph{display:flex;align-self:stretch}.om-hist .om-ph img{height:100%;min-height:320px;object-fit:cover;object-position:68% 35%}}
+@media(min-width:901px){.om-cols{column-count:2;column-gap:clamp(36px,4vw,64px)}}
 .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:22px}
 .haslo{background:#141618;color:#fff}
 .haslo .split{grid-template-columns:1.1fr .9fr}
@@ -546,6 +550,15 @@ a.p-it:hover{transform:translateY(-3px)}
   </div>
 </section>
 
+<section class="band b-grupa">
+  <div class="bg"><img src="img/f/grupa-1200.webp" srcset="img/f/grupa-800.webp 800w, img/f/grupa-1200.webp 1200w, img/f/grupa-1600.webp 1600w, img/f/grupa-2400.webp 2400w, img/f/grupa-2560.webp 2560w" sizes="100vw" width="2560" height="1350" alt="Zespół trenerów w suchych strojach EMS" loading="lazy" decoding="async"></div>
+  <div class="wrap">
+    <h2>Zostań trenerem EMS</h2><span class="bar"></span>
+    <p class="lead">Szkolimy trenerów personalnych, właścicieli studiów fitness oraz osoby z własnym sprzętem EMS. Nauczamy krok po kroku tajników elektrostymulacji mięśni. Nie bój się zacząć. Pomożemy!</p>
+    <a class="btn btn-or" href="szkolenia-ems/">Poznaj szkolenia</a>
+  </div>
+</section>
+
 <section class="sec grey" id="stroje">
   <div class="wrap">
     <div class="split wide">
@@ -562,24 +575,6 @@ a.p-it:hover{transform:translateY(-3px)}
   <article class="suit"><span class="no">3</span><div class="ph"><img src="img/f/kamizelka-2-720.webp" srcset="img/f/kamizelka-2-480.webp 480w, img/f/kamizelka-2-720.webp 720w, img/f/kamizelka-2-960.webp 960w, img/f/kamizelka-2-1400.webp 1400w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 28vw" width="1400" height="1615" alt="Klientka w kamizelce EMS XBody" style="object-position:50% 20%" loading="lazy" decoding="async"></div><div class="bd"><span class="tag t-slate">Technologia mokra</span><h3>Kamizelka EMS</h3><p>Pod nią ubierasz klasyczną, bawełnianą bieliznę, a całość nawadniamy wodą dla lepszego przewodnictwa. Najprostszy sposób, żeby zacząć.</p></div></article>
 </div>
 <p class="suits-note">Bieliznę treningową lub Drysuit kupujesz na własność, zostaje u Ciebie i służy tylko Tobie. Nie wiesz, który wybrać? Na treningu próbnym doradzimy, a każdą wersję możesz przetestować.</p>
-  </div>
-</section>
-
-<section class="sec dark" id="sprzet">
-  <div class="wrap">
-    <div class="split rev">
-      <div class="ph duo-ph"><img src="img/f/tablet-960.webp" srcset="img/f/tablet-640.webp 640w, img/f/tablet-960.webp 960w, img/f/tablet-1440.webp 1440w" sizes="(max-width:600px) 92vw, (max-width:900px) 55vw, 27vw" width="1440" height="960" alt="Trener steruje treningiem EMS z tabletu" loading="lazy" decoding="async"><img src="img/f/nadajnik-3-720.webp" srcset="img/f/nadajnik-3-480.webp 480w, img/f/nadajnik-3-720.webp 720w, img/f/nadajnik-3-960.webp 960w, img/f/nadajnik-3-1400.webp 1400w" sizes="(max-width:600px) 92vw, (max-width:900px) 38vw, 19vw" width="1400" height="1414" alt="Czarny bezprzewodowy nadajnik EMS przypięty do stroju" style="object-position:35% 50%" loading="lazy" decoding="async"></div>
-      <div class="txt">
-        <h2>Mobilność to podstawa naszej pracy</h2><span class="bar"></span>
-        <p class="big">Trenujemy na bezprzewodowym systemie XBody, światowego lidera w innowacyjnych rozwiązaniach EMS.</p>
-        <p>Nie potrzebujesz dużo miejsca. Ćwiczymy bez ciężarów i obciążeń. W naszych treningach możemy wykorzystywać maszyny fitness, takie jak rower czy orbitrek, jeśli takie posiadasz w domu.</p>
-      </div>
-    </div>
-    <div class="gear">
-  <div><b>Nadajnik Actiwear G2</b><span>Potężny, bezprzewodowy konektor EMS. Zapewnia silne impulsy oraz bardzo szerokie możliwości parametryzacji. Pełna swoboda ruchów, żadnych kabli.</span></div>
-  <div><b>Tablet XBody PRO</b><span>Jest sterem w ręku doświadczonego trenera. To na nim następuje programowanie treningu oraz dobór właściwych ustawień, adekwatnych do celów klienta.</span></div>
-  <div><b>Sprzęt przyjeżdża z nami</b><span>Nadajnik, tablet i kamizelki przywozimy ze sobą. Ty potrzebujesz jedynie 20 minut wolnego czasu i 2 x 2 metry podłogi.</span></div>
-</div>
   </div>
 </section>
 
@@ -604,20 +599,6 @@ a.p-it:hover{transform:translateY(-3px)}
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap">
-    <div class="split">
-      <div class="ph"><img src="img/f/mob-pilka-960.webp" srcset="img/f/mob-pilka-640.webp 640w, img/f/mob-pilka-960.webp 960w, img/f/mob-pilka-1280.webp 1280w" sizes="(max-width:900px) 92vw, 44vw" width="1280" height="1189" alt="Ćwiczenia mobilności z piłką pod okiem trenera, strój EMS" loading="lazy" decoding="async"></div>
-      <div class="txt">
-        <h2>Mobilność i zdrowy kręgosłup</h2><span class="bar"></span>
-        <p class="big">Impulsy docierają także do mięśni głębokich.</p>
-        <p>Łączymy elektrostymulację z ćwiczeniami mobilności i stabilizacji. To dobry kierunek dla osób, które dużo siedzą, odczuwają sztywność pleców albo wracają do ruchu po przerwie.</p>
-        <div class="acts"><a class="btn btn-dark" href="zabiegi/mobilnosc/">Mobilność z EMS</a><a class="more" href="zabiegi/leczenie-bolu-plecow/">Leczenie bólu pleców</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="sec grey">
   <div class="wrap">
     <div class="center"><h2>Jak wygląda wizyta trenera</h2><span class="bar"></span><p class="lead">My zajmujemy się sprzętem, Ty zadbaj tylko o swoje ciało.</p></div>
@@ -633,17 +614,40 @@ a.p-it:hover{transform:translateY(-3px)}
 
 <section class="sec">
   <div class="wrap">
-    <div class="center"><h2>Opinie klientów</h2><span class="bar"></span><p class="lead">Prawdziwe opinie z Google: po szkoleniach EMS i po treningach. Przełącz, żeby zobaczyć wybraną grupę.</p></div>
-    <div class="opw"><div class="op-bar" role="group" aria-label="Filtr opinii"><button type="button" data-k="szkolenia" aria-pressed="true">Szkolenia (4)</button><button type="button" data-k="treningi" aria-pressed="false">Treningi (9)</button><button type="button" data-k="all" aria-pressed="false">Wszystkie</button></div><div class="ops" tabindex="0" aria-label="Opinie klientów"><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Jestem bardzo zadowolona ze szkolenia! Ogrom wiedzy, fajne wskazówki odnośnie prowadzenia treningów i ogólnie całego biznesu. Na każdym etapie dało się odczuć, że wszystko jest poparte latami doświadczenia 💪🏼 bardzo polecam!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Wiktoria Bęben</b>Opinia z Google · 15.01.2024</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Szkolenie EMS -  dynamika, świetny trener i solidna dawka unikalnej wiedzy.<br>Szkolenie EMS było znakomite. Całościowo zaspokoiło moje oczekiwania.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Malwina Grzelczyk</b>Opinia z Google · 06.12.2023</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Ukończyłam zaawansowane szkolenie- kompleksowe wykorzystanie elektrostymulacji mięśni EMS w treningu personalnym. Dużo przydatnej oraz ciekawej wiedzy praktycznej jak i teoretycznej. Polecam serdecznie 💪</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Dorota Zaczkowska</b>Opinia z Google · 04.12.2023</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Polecam każdemu! Jestem po szkoleniu na trenera EMS u Tomka i jestem zachwycona! Tomek to profesjonalista w każdym calu. Jego ogromna wiedza, pasja i zaangażowanie sprawiają, że człowiek z miejsca chce ruszyć w świat i zarażać kolejnych ludzi zamiłowaniem do treningów EMS. Jeśli ktoś wątpi w skuteczność tych treningów to zapraszam do Tomka. Po jednym treningu z nim, zmienicie zdanie 😄<br>Dziękuję Tomek za wiedzę którą się ze mną podzieliłeś i za trening 🙂 Do zobaczenia 😀</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Beata Cimcioch</b>Opinia z Google · 13.08.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Polecam!!! Super treningi Pan Tomek bardzo miły i doświadczony trener jestem mega zadowolona i zachęcam do ćwiczeń. Duży też plus że<br>robimy formę  nie ruszając się z domu.:-)</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Edyta Wojewódzka</b>Opinia z Google · 15.01.2024</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Polecam<br>Ćwiczymy z mężem od 3 miesięcy dostrzegam same zalety.Po pierwsze minął ból kręgosłupa który straszne utrudniał funkcjonowanie.Po drugie treningi odbywają się w domu niesamowity komfort.<br>A najważniejsze:<br>trener Tomasz który niesamowicie jest zaangażowany w swoją pracę ,zna się na tym co robi i treningi  przebiegają w bardzo miłej atmosferze.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Donata Korzycka</b>Opinia z Google · 17.11.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Bardzo polecam treningi z Tomkiem, jest bardzo miły, uczciwy i nie obiecuje Bóg wie czego, po prostu mówi jak jest co mi bardzo odpowiada. Ma świetne podejście do osób które nie mają żadnego doczynienia ze sportem, spokojnie wszutko tłumaczy ale daje wycisk i nie oszczędza  😀.<br>Na każdy Trening przyjeżdża punktualnie a w razie spozienia zawsze informuje.<br>Przykro mi, że z powodu choroby nie mogę kontynuować treningów ale wszystkim polecam z całego serca ❤️</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Iwona Sikora</b>Opinia z Google · 06.11.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Najlepsze treningi najlepszy trener Tomek.<br>Osoba z ogromnym zaangażowaniem po prostu uwielbiam!!<br>Ćwiczymy już długo wiec do końca świata i jeden dzień dłużej 😂<br>Trening= efekty tutaj ta reguła jest nie do podważenia 🩷</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Sandra Fabisiak</b>Opinia z Google · 06.10.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Na początku nie wierzyłem w skuteczność EMS. Przypadek sprawił, że spróbowałem. Już po 3 treningach czułem różnice. Tak jakby moje ciało przestało być „rozklekotane”. Ćwiczę do dziś już prawie 6mcy. A nie lubię ćwiczeń siłowych. Wielka w tym zasługa Tomka, który zna się na rzeczy. Potrafi zmotywować. Potrafi „pocisnąć” na maksa. I widać tego efekty. Z czystym sumieniem polecam!!!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Piotr B.</b>Opinia z Google · 28.09.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening ciężki ale po paru miesiącach naprawdę czuć efekty!<br>W końcu nie dostaję zadyszki wchodzą w pracy po schodach i czuję mięśnie o których nawet nie wiedziałem!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Juliusz Rembowski</b>Opinia z Google · 01.09.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening z Tomkiem to profesjonalizm i ogromna wiedza o EMS. Polecam każdemu, kto szuka skutecznego treningu bez wychodzenia z domu.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Robert Kubiak</b>Opinia klienta</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Dzięki treningom EMS z Tomkiem zrzuciłam kilka kilogramów i znacząco zmniejszyłam ilość tkanki tłuszczowej. Super wygoda z dojazdem!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Jolanta Pustelnik</b>Opinia klienta</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening z Tomkiem to inwestycja w dobre samopoczucie. Profesjonalne podejście i ogromne doświadczenie.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Agata Czernik</b>Opinia klienta</span></article></div><div class="op-nav"><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=IMPULSE+THERAPY+Trening+EMS+%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Wszystkie opinie w Google</a><span><button type="button" class="op-prev" aria-label="Poprzednie opinie"></button><button type="button" class="op-next" aria-label="Następne opinie"></button></span></div></div>
+    <div class="split">
+      <div class="ph"><img src="img/f/mob-pilka-960.webp" srcset="img/f/mob-pilka-640.webp 640w, img/f/mob-pilka-960.webp 960w, img/f/mob-pilka-1280.webp 1280w" sizes="(max-width:900px) 92vw, 44vw" width="1280" height="1189" alt="Ćwiczenia mobilności z piłką pod okiem trenera, strój EMS" loading="lazy" decoding="async"></div>
+      <div class="txt">
+        <h2>Mobilność i zdrowy kręgosłup</h2><span class="bar"></span>
+        <p class="big">Impulsy docierają także do mięśni głębokich.</p>
+        <p>Łączymy elektrostymulację z ćwiczeniami mobilności i stabilizacji. To dobry kierunek dla osób, które dużo siedzą, odczuwają sztywność pleców albo wracają do ruchu po przerwie.</p>
+        <div class="acts"><a class="btn btn-dark" href="zabiegi/mobilnosc/">Mobilność z EMS</a><a class="more" href="zabiegi/leczenie-bolu-plecow/">Leczenie bólu pleców</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="band b-grupa">
-  <div class="bg"><img src="img/f/grupa-1200.webp" srcset="img/f/grupa-800.webp 800w, img/f/grupa-1200.webp 1200w, img/f/grupa-1600.webp 1600w, img/f/grupa-2400.webp 2400w, img/f/grupa-2560.webp 2560w" sizes="100vw" width="2560" height="1350" alt="Zespół trenerów w suchych strojach EMS" loading="lazy" decoding="async"></div>
+<section class="sec dark" id="sprzet">
   <div class="wrap">
-    <h2>Zostań trenerem EMS</h2><span class="bar"></span>
-    <p class="lead">Szkolimy trenerów personalnych, właścicieli studiów fitness oraz osoby z własnym sprzętem EMS. Nauczamy krok po kroku tajników elektrostymulacji mięśni. Nie bój się zacząć. Pomożemy!</p>
-    <a class="btn btn-or" href="szkolenia-ems/">Poznaj szkolenia</a>
+    <div class="split rev">
+      <div class="ph duo-ph"><img src="img/f/tablet-960.webp" srcset="img/f/tablet-640.webp 640w, img/f/tablet-960.webp 960w, img/f/tablet-1440.webp 1440w" sizes="(max-width:600px) 92vw, (max-width:900px) 55vw, 27vw" width="1440" height="960" alt="Trener steruje treningiem EMS z tabletu" loading="lazy" decoding="async"><img src="img/f/nadajnik-3-720.webp" srcset="img/f/nadajnik-3-480.webp 480w, img/f/nadajnik-3-720.webp 720w, img/f/nadajnik-3-960.webp 960w, img/f/nadajnik-3-1400.webp 1400w" sizes="(max-width:600px) 92vw, (max-width:900px) 38vw, 19vw" width="1400" height="1414" alt="Czarny bezprzewodowy nadajnik EMS przypięty do stroju" style="object-position:35% 50%" loading="lazy" decoding="async"></div>
+      <div class="txt">
+        <h2>Mobilność to podstawa naszej pracy</h2><span class="bar"></span>
+        <p class="big">Trenujemy na bezprzewodowym systemie XBody, światowego lidera w innowacyjnych rozwiązaniach EMS.</p>
+        <p>Nie potrzebujesz dużo miejsca. Ćwiczymy bez ciężarów i obciążeń. W naszych treningach możemy wykorzystywać maszyny fitness, takie jak rower czy orbitrek, jeśli takie posiadasz w domu.</p>
+      </div>
+    </div>
+    <div class="gear">
+  <div><b>Nadajnik Actiwear G2</b><span>Potężny, bezprzewodowy konektor EMS. Zapewnia silne impulsy oraz bardzo szerokie możliwości parametryzacji. Pełna swoboda ruchów, żadnych kabli.</span></div>
+  <div><b>Tablet XBody PRO</b><span>Jest sterem w ręku doświadczonego trenera. To na nim następuje programowanie treningu oraz dobór właściwych ustawień, adekwatnych do celów klienta.</span></div>
+  <div><b>Sprzęt przyjeżdża z nami</b><span>Nadajnik, tablet i kamizelki przywozimy ze sobą. Ty potrzebujesz jedynie 20 minut wolnego czasu i 2 x 2 metry podłogi.</span></div>
+</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="center"><h2>Opinie klientów</h2><span class="bar"></span><p class="lead">Prawdziwe opinie z Google: po szkoleniach EMS i po treningach. Przełącz, żeby zobaczyć wybraną grupę.</p></div>
+    <div class="opw"><div class="op-bar" role="group" aria-label="Filtr opinii"><button type="button" data-k="szkolenia" aria-pressed="true">Szkolenia (4)</button><button type="button" data-k="treningi" aria-pressed="false">Treningi (9)</button><button type="button" data-k="all" aria-pressed="false">Wszystkie</button></div><div class="ops" tabindex="0" aria-label="Opinie klientów"><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Jestem bardzo zadowolona ze szkolenia! Ogrom wiedzy, fajne wskazówki odnośnie prowadzenia treningów i ogólnie całego biznesu. Na każdym etapie dało się odczuć, że wszystko jest poparte latami doświadczenia 💪🏼 bardzo polecam!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Wiktoria Bęben</b>Opinia z Google · 15.01.2024</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Szkolenie EMS -  dynamika, świetny trener i solidna dawka unikalnej wiedzy.<br>Szkolenie EMS było znakomite. Całościowo zaspokoiło moje oczekiwania.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Malwina Grzelczyk</b>Opinia z Google · 06.12.2023</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Ukończyłam zaawansowane szkolenie- kompleksowe wykorzystanie elektrostymulacji mięśni EMS w treningu personalnym. Dużo przydatnej oraz ciekawej wiedzy praktycznej jak i teoretycznej. Polecam serdecznie 💪</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Dorota Zaczkowska</b>Opinia z Google · 04.12.2023</span></article><article class="op" data-k="szkolenia"><span class="op-k">Szkolenie EMS</span><div class="op-t"><p>Polecam każdemu! Jestem po szkoleniu na trenera EMS u Tomka i jestem zachwycona! Tomek to profesjonalista w każdym calu. Jego ogromna wiedza, pasja i zaangażowanie sprawiają, że człowiek z miejsca chce ruszyć w świat i zarażać kolejnych ludzi zamiłowaniem do treningów EMS. Jeśli ktoś wątpi w skuteczność tych treningów to zapraszam do Tomka. Po jednym treningu z nim, zmienicie zdanie 😄<br>Dziękuję Tomek za wiedzę którą się ze mną podzieliłeś i za trening 🙂 Do zobaczenia 😀</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Beata Cimcioch</b>Opinia z Google · 13.08.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Polecam!!! Super treningi Pan Tomek bardzo miły i doświadczony trener jestem mega zadowolona i zachęcam do ćwiczeń. Duży też plus że<br>robimy formę  nie ruszając się z domu.:-)</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Edyta Wojewódzka</b>Opinia z Google · 15.01.2024</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Polecam<br>Ćwiczymy z mężem od 3 miesięcy dostrzegam same zalety.Po pierwsze minął ból kręgosłupa który straszne utrudniał funkcjonowanie.Po drugie treningi odbywają się w domu niesamowity komfort.<br>A najważniejsze:<br>trener Tomasz który niesamowicie jest zaangażowany w swoją pracę ,zna się na tym co robi i treningi  przebiegają w bardzo miłej atmosferze.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Donata Korzycka</b>Opinia z Google · 17.11.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Bardzo polecam treningi z Tomkiem, jest bardzo miły, uczciwy i nie obiecuje Bóg wie czego, po prostu mówi jak jest co mi bardzo odpowiada. Ma świetne podejście do osób które nie mają żadnego doczynienia ze sportem, spokojnie wszutko tłumaczy ale daje wycisk i nie oszczędza  😀.<br>Na każdy Trening przyjeżdża punktualnie a w razie spozienia zawsze informuje.<br>Przykro mi, że z powodu choroby nie mogę kontynuować treningów ale wszystkim polecam z całego serca ❤️</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Iwona Sikora</b>Opinia z Google · 06.11.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Najlepsze treningi najlepszy trener Tomek.<br>Osoba z ogromnym zaangażowaniem po prostu uwielbiam!!<br>Ćwiczymy już długo wiec do końca świata i jeden dzień dłużej 😂<br>Trening= efekty tutaj ta reguła jest nie do podważenia 🩷</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Sandra Fabisiak</b>Opinia z Google · 06.10.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Na początku nie wierzyłem w skuteczność EMS. Przypadek sprawił, że spróbowałem. Już po 3 treningach czułem różnice. Tak jakby moje ciało przestało być „rozklekotane”. Ćwiczę do dziś już prawie 6mcy. A nie lubię ćwiczeń siłowych. Wielka w tym zasługa Tomka, który zna się na rzeczy. Potrafi zmotywować. Potrafi „pocisnąć” na maksa. I widać tego efekty. Z czystym sumieniem polecam!!!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Piotr B.</b>Opinia z Google · 28.09.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening ciężki ale po paru miesiącach naprawdę czuć efekty!<br>W końcu nie dostaję zadyszki wchodzą w pracy po schodach i czuję mięśnie o których nawet nie wiedziałem!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Juliusz Rembowski</b>Opinia z Google · 01.09.2023</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening z Tomkiem to profesjonalizm i ogromna wiedza o EMS. Polecam każdemu, kto szuka skutecznego treningu bez wychodzenia z domu.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Robert Kubiak</b>Opinia klienta</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Dzięki treningom EMS z Tomkiem zrzuciłam kilka kilogramów i znacząco zmniejszyłam ilość tkanki tłuszczowej. Super wygoda z dojazdem!</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Jolanta Pustelnik</b>Opinia klienta</span></article><article class="op" data-k="treningi" hidden><span class="op-k">Trening EMS</span><div class="op-t"><p>Trening z Tomkiem to inwestycja w dobre samopoczucie. Profesjonalne podejście i ogromne doświadczenie.</p><button type="button" class="op-more" hidden>Czytaj całą opinię</button></div><span class="op-a"><b>Agata Czernik</b>Opinia klienta</span></article></div><div class="op-nav"><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=IMPULSE+THERAPY+Trening+EMS+%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Wszystkie opinie w Google</a><span><button type="button" class="op-prev" aria-label="Poprzednie opinie"></button><button type="button" class="op-next" aria-label="Następne opinie"></button></span></div></div>
   </div>
 </section>
 

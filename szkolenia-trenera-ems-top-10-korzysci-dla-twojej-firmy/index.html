@@ -469,12 +469,16 @@ a.p-it:hover{transform:translateY(-3px)}
 .kick-or{display:inline-block;background:var(--or);color:var(--ink);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:3px;margin-bottom:16px}
 .om h2.om-lead{font-size:clamp(25px,2.1vw,34px);text-transform:none;letter-spacing:0}
 .om .txt>p{margin-top:16px}
-.om .split{align-items:start}
+.om .split{align-items:center}
 .om-h3{margin-top:30px}
 .om-sig{display:flex;flex-direction:column;color:var(--muted);font-size:15px}.om-sig b{color:var(--ink);font-size:17px}
 .om-ph img{border-radius:var(--r);width:100%}
 .om-hist{margin-top:clamp(40px,5vw,72px)}.om-hist .om-h3{margin-top:0}
 .om>.wrap>.om-h3{margin-top:clamp(40px,5vw,64px)}
+.om-hist-full{margin-top:clamp(36px,4vw,60px)}.om-hist-full .om-h3{margin-top:0}
+.om-cols{margin-top:12px}.om-cols p{margin:0}.om-hist-full .acts{margin-top:26px}
+@media(min-width:901px){.om .split.om-hist{align-items:stretch}.om-hist .om-ph{display:flex;align-self:stretch}.om-hist .om-ph img{height:100%;min-height:320px;object-fit:cover;object-position:68% 35%}}
+@media(min-width:901px){.om-cols{column-count:2;column-gap:clamp(36px,4vw,64px)}}
 .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:22px}
 .haslo{background:#141618;color:#fff}
 .haslo .split{grid-template-columns:1.1fr .9fr}
